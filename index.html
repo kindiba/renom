@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="index.css" />
+  <title>Document</title>
+  <style>
+    .container {
+  width: 80%;
+  max-width: 1200px;
+  margin: auto;
+  background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(to right, gold, rgba(204, 199, 199, 0.452), red) border-box;
+  border: 10px solid transparent;
+  border-radius: 12px;
+  
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  padding: 10px;
+  font-weight: bolder;
+}
+
+.menu a:hover {
+  color: red;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.milieu {
+  min-width: 280px;
+}
+
+h4 {
+
+  color: #181616;
+}
+
+h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.trait {
+  border: 1px solid red;
+  width: 30%;
+  margin: 10px 0;
+}
+
+h2 {
+  font-size: 24px;
+  color: rgb(19, 18, 18);
+
+}
+
+p {
+  color: cadetblue;
+  line-height: 1.5;
+}
+
+button {
+  width: 50%;
+  max-width: 200px;
+  height: 50px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  
+}
+
+button:hover {
+  background-color: darkred;
+}
+
+
+.rouge {
+  
+  min-width: 200px;
+  border: 10px solid red;
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  padding: 20px;
+}
+
+.noir {
+  width: 80%;
+  border: 8px solid black;
+  border-radius: 100px 100px 0;
+  overflow: hidden;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 40%;
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 10px;
+  }
+
+  section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .rouge {
+    width: 100%;
+    border-radius: 20px;
+  }
+
+  .milieu {
+    text-align: center;
+  }
+
+  .trait {
+    margin: 10px auto;
+    width: 50%;
+  }
+
+  button {
+    width: 80%;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h3>Dezven</h3>
+      <nav class="menu">
+        <a href="">Home</a>
+        <a href="">About us</a>
+        <a href="">Services</a>
+        <a href="">Experiences</a>
+        <a href="">Portfolio</a>
+        <a href="">Testimonial</a>
+        <a href="">Contact us</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="milieu">
+          <h4>Hi, there I'm</h4>
+          <h1>Dezven Indiana</h1>
+          <div class="trait"></div>
+          <h2>Freelance Developer</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. <br />
+            Illo error aliquam esse deserunt, tempore non asperiores! Nemo.
+          </p>
+          <button>Contact Me</button>
+        </div>
+
+        <div class="rouge">
+          <div class="noir">
+            <div>
+              <img src="tof2.png" alt="tof2" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
